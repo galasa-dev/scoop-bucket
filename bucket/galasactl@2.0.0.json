@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "description": "Galasa CLI tool for managing and running Galasa tests. Version 2.0.0",
+  "homepage": "https://galasa.dev",
+  "license": "EPL-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/galasa-dev/galasa/releases/download/v2.0.0/galasactl-windows-x86_64.exe",
+      "hash": "7b56f798b58c9f3ae8506a18e88a8347d85a4e52f3504e1256441d9e5835701c",
+      "bin": [
+        [
+          "galasactl-windows-x86_64.exe",
+          "galasactl"
+        ]
+      ]
+    }
+  },
+  "checkver": {
+    "github": "https://github.com/galasa-dev/galasa"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/galasa-dev/galasa/releases/download/v$version/galasactl-windows-x86_64.exe"
+      }
+    }
+  }
+}
